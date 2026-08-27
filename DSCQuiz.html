@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Structures Technical Quiz</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .quiz {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .question {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .question p {
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        label:hover {
+            background-color: #eeeeee;
+        }
+
+        .result {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .correct {
+            color: green;
+        }
+
+        .wrong {
+            color: red;
+        }
+
+        #score {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="quiz">
+
+    <h1>Data Structures - Technical Quiz</h1>
+
+    <!-- Q1 -->
+    <div class="question">
+        <p>1. Which function dynamically allocates memory and initializes all allocated bytes to zero?</p>
+
+        <label><input type="radio" name="q1"
+            onclick="checkAnswer(this, 'B', 1)"> A) malloc()</label>
+
+        <label><input type="radio" name="q1"
+            onclick="checkAnswer(this, 'B', 1)"> B) calloc()</label>
+
+        <label><input type="radio" name="q1"
+            onclick="checkAnswer(this, 'B', 1)"> C) realloc()</label>
+
+        <label><input type="radio" name="q1"
+            onclick="checkAnswer(this, 'B', 1)"> D) free()</label>
+
+        <div id="result1" class="result"></div>
+    </div>
+
+
+    <!-- Q2 -->
+    <div class="question">
+        <p>2. What happens if realloc() fails to allocate the requested memory?</p>
+
+        <label><input type="radio" name="q2"
+            onclick="checkAnswer(this, 'C', 2)"> A) Original memory is automatically freed</label>
+
+        <label><input type="radio" name="q2"
+            onclick="checkAnswer(this, 'C', 2)"> B) Program always terminates</label>
+
+        <label><input type="radio" name="q2"
+            onclick="checkAnswer(this, 'C', 2)"> C) NULL is returned and original block remains unchanged</label>
+
+        <label><input type="radio" name="q2"
+            onclick="checkAnswer(this, 'C', 2)"> D) Memory is initialized to zero</label>
+
+        <div id="result2" class="result"></div>
+    </div>
+
+
+    <!-- Q3 -->
+    <div class="question">
+        <p>3. Which situation causes a memory leak?</p>
+
+        <label><input type="radio" name="q3"
+            onclick="checkAnswer(this, 'C', 3)"> A) Calling free(ptr)</label>
+
+        <label><input type="radio" name="q3"
+            onclick="checkAnswer(this, 'C', 3)"> B) Using calloc()</label>
+
+        <label><input type="radio" name="q3"
+            onclick="checkAnswer(this, 'C', 3)"> C) Losing the pointer to dynamically allocated memory</label>
+
+        <label><input type="radio" name="q3"
+            onclick="checkAnswer(this, 'C', 3)"> D) Using realloc() correctly</label>
+
+        <div id="result3" class="result"></div>
+    </div>
+
+
+    <!-- Q4 -->
+    <div class="question">
+        <p>4. What is a dangling pointer?</p>
+
+        <label><input type="radio" name="q4"
+            onclick="checkAnswer(this, 'B', 4)"> A) A pointer containing NULL</label>
+
+        <label><input type="radio" name="q4"
+            onclick="checkAnswer(this, 'B', 4)"> B) A pointer referring to freed or invalid memory</label>
+
+        <label><input type="radio" name="q4"
+            onclick="checkAnswer(this, 'B', 4)"> C) A pointer to an array</label>
+
+        <label><input type="radio" name="q4"
+            onclick="checkAnswer(this, 'B', 4)"> D) A pointer to a structure</label>
+
+        <div id="result4" class="result"></div>
+    </div>
+
+
+    <!-- Q5 -->
+    <div class="question">
+        <p>5. Which sorting algorithm is generally efficient for nearly sorted data?</p>
+
+        <label><input type="radio" name="q5"
+            onclick="checkAnswer(this, 'A', 5)"> A) Insertion Sort</label>
+
+        <label><input type="radio" name="q5"
+            onclick="checkAnswer(this, 'A', 5)"> B) Selection Sort</label>
+
+        <label><input type="radio" name="q5"
+            onclick="checkAnswer(this, 'A', 5)"> C) Heap Sort</label>
+
+        <label><input type="radio" name="q5"
+            onclick="checkAnswer(this, 'A', 5)"> D) Counting Sort</label>
+
+        <div id="result5" class="result"></div>
+    </div>
+
+
+    <!-- Q6 -->
+    <div class="question">
+        <p>6. Which sorting algorithm uses the divide-and-conquer technique?</p>
+
+        <label><input type="radio" name="q6"
+            onclick="checkAnswer(this, 'B', 6)"> A) Selection Sort</label>
+
+        <label><input type="radio" name="q6"
+            onclick="checkAnswer(this, 'B', 6)"> B) Merge Sort</label>
+
+        <label><input type="radio" name="q6"
+            onclick="checkAnswer(this, 'B', 6)"> C) Bubble Sort</label>
+
+        <label><input type="radio" name="q6"
+            onclick="checkAnswer(this, 'B', 6)"> D) Insertion Sort</label>
+
+        <div id="result6" class="result"></div>
+    </div>
+
+
+    <!-- Q7 -->
+    <div class="question">
+        <p>7. If Quick Sort always selects the smallest element as pivot, what is its worst-case complexity?</p>
+
+        <label><input type="radio" name="q7"
+            onclick="checkAnswer(this, 'D', 7)"> A) O(1)</label>
+
+        <label><input type="radio" name="q7"
+            onclick="checkAnswer(this, 'D', 7)"> B) O(log n)</label>
+
+        <label><input type="radio" name="q7"
+            onclick="checkAnswer(this, 'D', 7)"> C) O(n log n)</label>
+
+        <label><input type="radio" name="q7"
+            onclick="checkAnswer(this, 'D', 7)"> D) O(n²)</label>
+
+        <div id="result7" class="result"></div>
+    </div>
+
+
+    <!-- Q8 -->
+    <div class="question">
+        <p>8. Which sorting algorithm is NOT stable in its standard implementation?</p>
+
+        <label><input type="radio" name="q8"
+            onclick="checkAnswer(this, 'D', 8)"> A) Bubble Sort</label>
+
+        <label><input type="radio" name="q8"
+            onclick="checkAnswer(this, 'D', 8)"> B) Insertion Sort</label>
+
+        <label><input type="radio" name="q8"
+            onclick="checkAnswer(this, 'D', 8)"> C) Merge Sort</label>
+
+        <label><input type="radio" name="q8"
+            onclick="checkAnswer(this, 'D', 8)"> D) Heap Sort</label>
+
+        <div id="result8" class="result"></div>
+    </div>
+
+
+    <!-- Q9 -->
+    <div class="question">
+        <p>9. Which of the following is a non-comparison-based sorting technique?</p>
+
+        <label><input type="radio" name="q9"
+            onclick="checkAnswer(this, 'D', 9)"> A) Quick Sort</label>
+
+        <label><input type="radio" name="q9"
+            onclick="checkAnswer(this, 'D', 9)"> B) Merge Sort</label>
+
+        <label><input type="radio" name="q9"
+            onclick="checkAnswer(this, 'D', 9)"> C) Heap Sort</label>
+
+        <label><input type="radio" name="q9"
+            onclick="checkAnswer(this, 'D', 9)"> D) Counting Sort</label>
+
+        <div id="result9" class="result"></div>
+    </div>
+
+
+    <!-- Q10 -->
+    <div class="question">
+        <p>10. A sorting algorithm is called stable when:</p>
+
+        <label><input type="radio" name="q10"
+            onclick="checkAnswer(this, 'C', 10)"> A) It always takes O(n log n)</label>
+
+        <label><input type="radio" name="q10"
+            onclick="checkAnswer(this, 'C', 10)"> B) It uses constant memory</label>
+
+        <label><input type="radio" name="q10"
+            onclick="checkAnswer(this, 'C', 10)"> C) Equal elements retain their relative order</label>
+
+        <label><input type="radio" name="q10"
+            onclick="checkAnswer(this, 'C', 10)"> D) It works only on sorted data</label>
+
+        <div id="result10" class="result"></div>
+    </div>
+
+
+    <!-- Q11 -->
+    <div class="question">
+        <p>11. Which sorting technique is suitable when the range of integer values is small compared with the number of elements?</p>
+
+        <label><input type="radio" name="q11"
+            onclick="checkAnswer(this, 'A', 11)"> A) Counting Sort</label>
+
+        <label><input type="radio" name="q11"
+            onclick="checkAnswer(this, 'A', 11)"> B) Quick Sort</label>
+
+        <label><input type="radio" name="q11"
+            onclick="checkAnswer(this, 'A', 11)"> C) Merge Sort</label>
+
+        <label><input type="radio" name="q11"
+            onclick="checkAnswer(this, 'A', 11)"> D) Heap Sort</label>
+
+        <div id="result11" class="result"></div>
+    </div>
+
+
+    <!-- Q12 -->
+    <div class="question">
+        <p>12. Which classification divides sorting into internal and external sorting?</p>
+
+        <label><input type="radio" name="q12"
+            onclick="checkAnswer(this, 'B', 12)"> A) Linear and nonlinear</label>
+
+        <label><input type="radio" name="q12"
+            onclick="checkAnswer(this, 'B', 12)"> B) Internal and external</label>
+
+        <label><input type="radio" name="q12"
+            onclick="checkAnswer(this, 'B', 12)"> C) Static and dynamic</label>
+
+        <label><input type="radio" name="q12"
+            onclick="checkAnswer(this, 'B', 12)"> D) Sequential and hierarchical</label>
+
+        <div id="result12" class="result"></div>
+    </div>
+
+
+    <!-- Q13 -->
+    <div class="question">
+        <p>13. Binary Search can be directly applied when the data is:</p>
+
+        <label><input type="radio" name="q13"
+            onclick="checkAnswer(this, 'B', 13)"> A) Unsorted</label>
+
+        <label><input type="radio" name="q13"
+            onclick="checkAnswer(this, 'B', 13)"> B) Sorted</label>
+
+        <label><input type="radio" name="q13"
+            onclick="checkAnswer(this, 'B', 13)"> C) Stored in a stack</label>
+
+        <label><input type="radio" name="q13"
+            onclick="checkAnswer(this, 'B', 13)"> D) Stored randomly</label>
+
+        <div id="result13" class="result"></div>
+    </div>
+
+
+    <!-- Q14 -->
+    <div class="question">
+        <p>14. What is the worst-case time complexity of Binary Search?</p>
+
+        <label><input type="radio" name="q14"
+            onclick="checkAnswer(this, 'C', 14)"> A) O(n)</label>
+
+        <label><input type="radio" name="q14"
+            onclick="checkAnswer(this, 'C', 14)"> B) O(n²)</label>
+
+        <label><input type="radio" name="q14"
+            onclick="checkAnswer(this, 'C', 14)"> C) O(log n)</label>
+
+        <label><input type="radio" name="q14"
+            onclick="checkAnswer(this, 'C', 14)"> D) O(1)</label>
+
+        <div id="result14" class="result"></div>
+    </div>
+
+
+    <!-- Q15 -->
+    <div class="question">
+        <p>15. If an array contains 1024 sorted elements, approximately how many comparisons are needed in the worst case using Binary Search?</p>
+
+        <label><input type="radio" name="q15"
+            onclick="checkAnswer(this, 'C', 15)"> A) 1024</label>
+
+        <label><input type="radio" name="q15"
+            onclick="checkAnswer(this, 'C', 15)"> B) 512</label>
+
+        <label><input type="radio" name="q15"
+            onclick="checkAnswer(this, 'C', 15)"> C) 10</label>
+
+        <label><input type="radio" name="q15"
+            onclick="checkAnswer(this, 'C', 15)"> D) 100</label>
+
+        <div id="result15" class="result"></div>
+    </div>
+
+
+    <!-- Q16 -->
+    <div class="question">
+        <p>16. A stack follows which principle?</p>
+
+        <label><input type="radio" name="q16"
+            onclick="checkAnswer(this, 'B', 16)"> A) FIFO</label>
+
+        <label><input type="radio" name="q16"
+            onclick="checkAnswer(this, 'B', 16)"> B) LIFO</label>
+
+        <label><input type="radio" name="q16"
+            onclick="checkAnswer(this, 'B', 16)"> C) FCFS</label>
+
+        <label><input type="radio" name="q16"
+            onclick="checkAnswer(this, 'B', 16)"> D) Random</label>
+
+        <div id="result16" class="result"></div>
+    </div>
+
+
+    <!-- Q17 -->
+    <div class="question">
+        <p>17. Which operation removes an element from a stack?</p>
+
+        <label><input type="radio" name="q17"
+            onclick="checkAnswer(this, 'B', 17)"> A) Push</label>
+
+        <label><input type="radio" name="q17"
+            onclick="checkAnswer(this, 'B', 17)"> B) Pop</label>
+
+        <label><input type="radio" name="q17"
+            onclick="checkAnswer(this, 'B', 17)"> C) Peek</label>
+
+        <label><input type="radio" name="q17"
+            onclick="checkAnswer(this, 'B', 17)"> D) Enqueue</label>
+
+        <div id="result17" class="result"></div>
+    </div>
+
+
+    <!-- Q18 -->
+    <div class="question">
+        <p>18. What condition occurs when pop() is performed on an empty stack?</p>
+
+        <label><input type="radio" name="q18"
+            onclick="checkAnswer(this, 'B', 18)"> A) Overflow</label>
+
+        <label><input type="radio" name="q18"
+            onclick="checkAnswer(this, 'B', 18)"> B) Underflow</label>
+
+        <label><input type="radio" name="q18"
+            onclick="checkAnswer(this, 'B', 18)"> C) Collision</label>
+
+        <label><input type="radio" name="q18"
+            onclick="checkAnswer(this, 'B', 18)"> D) Fragmentation</label>
+
+        <div id="result18" class="result"></div>
+    </div>
+
+
+    <!-- Q19 -->
+    <div class="question">
+        <p>19. Which application commonly uses a stack?</p>
+
+        <label><input type="radio" name="q19"
+            onclick="checkAnswer(this, 'C', 19)"> A) CPU scheduling</label>
+
+        <label><input type="radio" name="q19"
+            onclick="checkAnswer(this, 'C', 19)"> B) Printer scheduling</label>
+
+        <label><input type="radio" name="q19"
+            onclick="checkAnswer(this, 'C', 19)"> C) Undo operation</label>
+
+        <label><input type="radio" name="q19"
+            onclick="checkAnswer(this, 'C', 19)"> D) Breadth First Search</label>
+
+        <div id="result19" class="result"></div>
+    </div>
+
+
+    <!-- Q20 -->
+    <div class="question">
+        <p>20. A queue follows which principle?</p>
+
+        <label><input type="radio" name="q20"
+            onclick="checkAnswer(this, 'B', 20)"> A) LIFO</label>
+
+        <label><input type="radio" name="q20"
+            onclick="checkAnswer(this, 'B', 20)"> B) FIFO</label>
+
+        <label><input type="radio" name="q20"
+            onclick="checkAnswer(this, 'B', 20)"> C) FILO</label>
+
+        <label><input type="radio" name="q20"
+            onclick="checkAnswer(this, 'B', 20)"> D) Random</label>
+
+        <div id="result20" class="result"></div>
+    </div>
+
+
+    <!-- Q21 -->
+    <div class="question">
+        <p>21. Which operation inserts an element into a queue?</p>
+
+        <label><input type="radio" name="q21"
+            onclick="checkAnswer(this, 'C', 21)"> A) Dequeue</label>
+
+        <label><input type="radio" name="q21"
+            onclick="checkAnswer(this, 'C', 21)"> B) Pop</label>
+
+        <label><input type="radio" name="q21"
+            onclick="checkAnswer(this, 'C', 21)"> C) Enqueue</label>
+
+        <label><input type="radio" name="q21"
+            onclick="checkAnswer(this, 'C', 21)"> D) Push</label>
+
+        <div id="result21" class="result"></div>
+    </div>
+
+
+    <!-- Q22 -->
+    <div class="question">
+        <p>22. Which data structure solves the wasted-space problem of a simple linear queue?</p>
+
+        <label><input type="radio" name="q22"
+            onclick="checkAnswer(this, 'B', 22)"> A) Stack</label>
+
+        <label><input type="radio" name="q22"
+            onclick="checkAnswer(this, 'B', 22)"> B) Circular Queue</label>
+
+        <label><input type="radio" name="q22"
+            onclick="checkAnswer(this, 'B', 22)"> C) Heap</label>
+
+        <label><input type="radio" name="q22"
+            onclick="checkAnswer(this, 'B', 22)"> D) Tree</label>
+
+        <div id="result22" class="result"></div>
+    </div>
+
+
+    <!-- Q23 -->
+    <div class="question">
+        <p>23. In a circular queue of size n, what is the next position after index n-1?</p>
+
+        <label><input type="radio" name="q23"
+            onclick="checkAnswer(this, 'C', 23)"> A) n</label>
+
+        <label><input type="radio" name="q23"
+            onclick="checkAnswer(this, 'C', 23)"> B) n+1</label>
+
+        <label><input type="radio" name="q23"
+            onclick="checkAnswer(this, 'C', 23)"> C) 0</label>
+
+        <label><input type="radio" name="q23"
+            onclick="checkAnswer(this, 'C', 23)"> D) -1</label>
+
+        <div id="result23" class="result"></div>
+    </div>
+
+
+    <!-- Q24 -->
+    <div class="question">
+        <p>24. Which data structure is commonly used for Breadth First Search?</p>
+
+        <label><input type="radio" name="q24"
+            onclick="checkAnswer(this, 'B', 24)"> A) Stack</label>
+
+        <label><input type="radio" name="q24"
+            onclick="checkAnswer(this, 'B', 24)"> B) Queue</label>
+
+        <label><input type="radio" name="q24"
+            onclick="checkAnswer(this, 'B', 24)"> C) Heap</label>
+
+        <label><input type="radio" name="q24"
+            onclick="checkAnswer(this, 'B', 24)"> D) Tree</label>
+
+        <div id="result24" class="result"></div>
+    </div>
+
+
+    <!-- Q25 -->
+    <div class="question">
+        <p>25. Which data structure is primarily used for converting infix expressions into postfix?</p>
+
+        <label><input type="radio" name="q25"
+            onclick="checkAnswer(this, 'C', 25)"> A) Queue</label>
+
+        <label><input type="radio" name="q25"
+            onclick="checkAnswer(this, 'C', 25)"> B) Array</label>
+
+        <label><input type="radio" name="q25"
+            onclick="checkAnswer(this, 'C', 25)"> C) Stack</label>
+
+        <label><input type="radio" name="q25"
+            onclick="checkAnswer(this, 'C', 25)"> D) Linked List</label>
+
+        <div id="result25" class="result"></div>
+    </div>
+
+
+    <!-- Q26 -->
+    <div class="question">
+        <p>26. What is the postfix form of A + B * C?</p>
+
+        <label><input type="radio" name="q26"
+            onclick="checkAnswer(this, 'A', 26)"> A) ABC*+</label>
+
+        <label><input type="radio" name="q26"
+            onclick="checkAnswer(this, 'A', 26)"> B) AB+C*</label>
+
+        <label><input type="radio" name="q26"
+            onclick="checkAnswer(this, 'A', 26)"> C) +A*BC</label>
+
+        <label><input type="radio" name="q26"
+            onclick="checkAnswer(this, 'A', 26)"> D) ABC+*</label>
+
+        <div id="result26" class="result"></div>
+    </div>
+
+
+    <!-- Q27 -->
+    <div class="question">
+        <p>27. What is the postfix form of (A + B) * C?</p>
+
+        <label><input type="radio" name="q27"
+            onclick="checkAnswer(this, 'B', 27)"> A) ABC+*</label>
+
+        <label><input type="radio" name="q27"
+            onclick="checkAnswer(this, 'B', 27)"> B) AB+C*</label>
+
+        <label><input type="radio" name="q27"
+            onclick="checkAnswer(this, 'B', 27)"> C) AB*+C</label>
+
+        <label><input type="radio" name="q27"
+            onclick="checkAnswer(this, 'B', 27)"> D) +AB*C</label>
+
+        <div id="result27" class="result"></div>
+    </div>
+
+
+    <!-- Q28 -->
+    <div class="question">
+        <p>28. What is the postfix form of A + B * C - D?</p>
+
+        <label><input type="radio" name="q28"
+            onclick="checkAnswer(this, 'A', 28)"> A) ABC*+D-</label>
+
+        <label><input type="radio" name="q28"
+            onclick="checkAnswer(this, 'A', 28)"> B) AB+C*D-</label>
+
+        <label><input type="radio" name="q28"
+            onclick="checkAnswer(this, 'A', 28)"> C) ABC+*D-</label>
+
+        <label><input type="radio" name="q28"
+            onclick="checkAnswer(this, 'A', 28)"> D) ABCD-*+</label>
+
+        <div id="result28" class="result"></div>
+    </div>
+
+
+    <!-- Q29 -->
+    <div class="question">
+        <p>29. Evaluate the postfix expression: 5 3 2 * +</p>
+
+        <label><input type="radio" name="q29"
+            onclick="checkAnswer(this, 'A', 29)"> A) 11</label>
+
+        <label><input type="radio" name="q29"
+            onclick="checkAnswer(this, 'A', 29)"> B) 16</label>
+
+        <label><input type="radio" name="q29"
+            onclick="checkAnswer(this, 'A', 29)"> C) 10</label>
+
+        <label><input type="radio" name="q29"
+            onclick="checkAnswer(this, 'A', 29)"> D) 13</label>
+
+        <div id="result29" class="result"></div>
+    </div>
+
+
+    <!-- Q30 -->
+    <div class="question">
+        <p>30. Which operator generally has the highest precedence?</p>
+
+        <label><input type="radio" name="q30"
+            onclick="checkAnswer(this, 'D', 30)"> A) +</label>
+
+        <label><input type="radio" name="q30"
+            onclick="checkAnswer(this, 'D', 30)"> B) *</label>
+
+        <label><input type="radio" name="q30"
+            onclick="checkAnswer(this, 'D', 30)"> C) /</label>
+
+        <label><input type="radio" name="q30"
+            onclick="checkAnswer(this, 'D', 30)"> D) ^</label>
+
+        <div id="result30" class="result"></div>
+    </div>
+
+
+    <button onclick="showScore()">Submit Quiz</button>
+
+    <div id="score"></div>
+
+</div>
+
+
+<script>
+
+let score = 0;
+let answered = [];
+
+function checkAnswer(selected, correctAnswer, questionNumber) {
+
+    let result = document.getElementById("result" + questionNumber);
+
+    let selectedText = selected.parentElement.innerText.trim();
+
+    if (selectedText.startsWith(correctAnswer + ")")) {
+
+        result.innerHTML = "✅ Correct Answer!";
+        result.className = "result correct";
+
+        // Count only the first selection
+        if (!answered[questionNumber]) {
+            score++;
+            answered[questionNumber] = true;
+        }
+
+    } else {
+
+        result.innerHTML =
+            "❌ Wrong Answer! Correct answer is " + correctAnswer;
+
+        result.className = "result wrong";
+
+        answered[questionNumber] = true;
+    }
+}
+
+
+function showScore() {
+
+    let totalAnswered = 0;
+
+    for (let i = 1; i <= 30; i++) {
+
+        let radios = document.getElementsByName("q" + i);
+
+        for (let radio of radios) {
+            if (radio.checked) {
+                totalAnswered++;
+                break;
+            }
+        }
+    }
+
+    let percentage = (score / 30) * 100;
+
+    let message;
+
+    if (percentage >= 90) {
+        message = "Excellent! 🏆";
+    }
+    else if (percentage >= 75) {
+        message = "Very Good! 👏";
+    }
+    else if (percentage >= 50) {
+        message = "Good! 👍";
+    }
+    else {
+        message = "Keep Practicing! 📚";
+    }
+
+    document.getElementById("score").innerHTML =
+        "Score: " + score + " / 30<br>" +
+        "Percentage: " + percentage.toFixed(1) + "%<br>" +
+        message;
+}
+
+</script>
+
+</body>
+</html>
